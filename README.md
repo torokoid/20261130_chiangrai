@@ -248,7 +248,7 @@ p.note { display: none; }
 <h2><span class="yellow">ドアに日本語が書かれた屋台が居ました</span></h2>
 <a href="20261130_00022.jpeg" target="_blank"><img src="20261130_00022.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">バイクの3名乗車はごく普通</span></h2>
+<h2><span class="yellow">バイクの3名乗車はごく普通、後ろのお父さんは赤ちゃん抱いて息子も乗せた3人乗りでした</span></h2>
 <a href="20261130_00023.jpeg" target="_blank"><img src="20261130_00023.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">メーチャンの街のLotus、西の空がこちらも綺麗</span></h2>
